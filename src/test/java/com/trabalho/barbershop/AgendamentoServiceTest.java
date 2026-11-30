@@ -50,7 +50,7 @@ class AgendamentoServiceTest {
 
         Usuario barbeiro = new Usuario();
         barbeiro.setId(1L);
-        barbeiro.setNome("Pedro");
+        barbeiro.setNome("Rafael");
         barbeiro.setTelefone("43999999999");
         barbeiro.setEmail("rafael@gmail.com");
 
