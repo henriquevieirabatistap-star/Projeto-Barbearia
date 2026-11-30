@@ -48,6 +48,7 @@ class AgendamentoServiceTest {
         dto.setBarbeiroId(1L);
         dto.setServicosIds(Collections.singletonList(1L)); 
 
+        
         Usuario barbeiro = new Usuario();
         barbeiro.setId(1L);
         barbeiro.setNome("Pedro");
